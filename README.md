@@ -1,2 +1,2 @@
 # my-Google-link-cool
-[google.com](www.google.com)
+[google.com](https://www.google.com/)
